@@ -1,3 +1,4 @@
+#![recursion_limit = "512"]
 // Copyright 2020 Damir Jelić
 // Copyright 2020 The Matrix.org Foundation C.I.C.
 //
